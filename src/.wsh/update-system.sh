@@ -79,6 +79,11 @@ function update-system() {
     sudo usermod -aG input $USER
   fi
 
+  if ! groups $USER | grep -q "\boptical\b"; then
+    echo -e "\nAdded you to the optical group"
+    sudo usermod -aG optical $USER
+  fi
+
   echo -n "\nDo you want to install/update flatpak packages? (Y/n): "
   read answer
   answer=$(echo "$answer" | tr '[:upper:]' '[:lower:]')
