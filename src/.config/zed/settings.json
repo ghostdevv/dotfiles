@@ -14,12 +14,16 @@
 	"edit_predictions": {
 		"provider": "zed",
 		"open_ai_compatible_api": {
-			"prompt_format": "zeta2",
-			"api_url": "http://127.0.0.1:7748/v1/completions",
-			"model": "zeta-2",
+			"prompt_format": "zeta2_1",
+			"api_url": "http://127.0.0.1:8080/v1/completions",
+			"model": "zeta-2.1",
+			"max_output_tokens": 512,
 		},
 	},
 	"agent": {
+		"threads_sidebar": {
+			"position": "right",
+		},
 		"tool_permissions": {
 			"tools": {
 				"create_directory": {
@@ -27,23 +31,12 @@
 				},
 			},
 		},
-		"sidebar_side": "right",
 		"dock": "right",
 		"inline_assistant_model": {
-			"provider": "wai",
-			"model": "qwen-3.6-35b-a3b",
+			"provider": "copilot_chat",
+			"model": "gpt-5-mini",
 		},
 		"favorite_models": [
-			{
-				"provider": "wai",
-				"model": "minimax-m2.5",
-				"enable_thinking": false,
-			},
-			{
-				"provider": "wai",
-				"model": "minimax-m2.7",
-				"enable_thinking": false,
-			},
 			{
 				"provider": "copilot_chat",
 				"model": "claude-sonnet-4.6",
@@ -53,19 +46,23 @@
 			{
 				"provider": "wai",
 				"model": "qwen-3.6-35b-a3b",
-				"enable_thinking": false,
+				"enable_thinking": true,
+			},
+			{
+				"provider": "wai",
+				"model": "qwen-4-35b-a3b",
+				"enable_thinking": true,
 			},
 		],
 		"show_turn_stats": true,
 		"play_sound_when_agent_done": "always",
-		"default_profile": "write",
+		"default_profile": "minimal",
 		"enabled": true,
 		"enable_feedback": false,
 		"default_model": {
-			"effort": "high",
 			"enable_thinking": true,
-			"provider": "copilot_chat",
-			"model": "claude-sonnet-4.6",
+			"provider": "llama.cpp",
+			"model": "qwen-4-35b-a3b",
 		},
 	},
 	"agent_servers": {
@@ -73,64 +70,23 @@
 			"type": "registry",
 		},
 		"opencode": {
+			"default_config_options": {
+				"model": "wai/qwen-4-35b-a3b",
+			},
 			"type": "extension",
 			"favorite_models": [
 				"wai/minimax-m2.5",
 				"wai/minimax-m2.7",
 				"wai/qwen-3.6-35b-a3b",
+				"wai/qwen-4-35b-a3b",
 			],
 		},
 	},
 	"language_models": {
+		"llama.cpp": {
+			"api_url": "https://ai.willow.sh",
+		},
 		"openai_compatible": {
-			"wai": {
-				"api_url": "https://ai.willow.sh/v1",
-				"available_models": [
-					{
-						"name": "minimax-m2.5",
-						"display_name": "Minimax M2.5",
-						"max_tokens": 131072,
-						"max_output_tokens": 32768,
-						"max_completion_tokens": 32768,
-						"capabilities": {
-							"tools": true,
-							"images": false,
-							"parallel_tool_calls": true,
-							"prompt_cache_key": false,
-							"chat_completions": true,
-						},
-					},
-					{
-						"name": "minimax-m2.7",
-						"display_name": "Minimax M2.7",
-						"max_tokens": 65536,
-						"max_output_tokens": 16384,
-						"max_completion_tokens": 16384,
-						"capabilities": {
-							"tools": true,
-							"images": false,
-							"parallel_tool_calls": true,
-							"prompt_cache_key": false,
-							"chat_completions": true,
-						},
-					},
-					{
-						"name": "qwen-3.6-35b-a3b",
-						"display_name": "Qwen 3.6 35B A3B",
-						"max_tokens": 131072,
-						"max_output_tokens": 16384,
-						"max_completion_tokens": 16384,
-						"reasoning_effort": "medium",
-						"capabilities": {
-							"tools": true,
-							"images": true,
-							"parallel_tool_calls": true,
-							"prompt_cache_key": false,
-							"chat_completions": true,
-						},
-					},
-				],
-			},
 			"local": {
 				"api_url": "http://127.0.0.1:7748/v1",
 				"available_models": [
@@ -205,7 +161,7 @@
 		"group_by": "none",
 		"commit_title_max_length": 72,
 		"show_count_badge": true,
-		"folder_icons": false,
+		"folder_indicator": "chevron",
 	},
 	"outline_panel": {
 		"dock": "right",
@@ -293,6 +249,9 @@
 			"formatter": "language_server",
 		},
 		"Rust": {
+			"formatter": "language_server",
+		},
+		"Gleam": {
 			"formatter": "language_server",
 		},
 	},
