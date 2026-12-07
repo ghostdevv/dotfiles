@@ -208,6 +208,7 @@ gleam
 rebar3
 watchexec
 craftos-pc
+strace
 
 ## Wasm
 wasmtime
