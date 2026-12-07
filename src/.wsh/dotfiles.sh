@@ -153,6 +153,7 @@ function update-dotfiles() {
   _dotfiles_download ".config/opencode/svelte.json"
   _dotfiles_download ".config/opencode/cli.json"
   _dotfiles_download ".config/opencode/themes/GHOST.json"
+  _dotfiles_download ".config/opencode/agents/chat.md"
   _dotfiles_download ".config/opencode/commands/pr-comments.md"
   _dotfiles_download ".config/opencode/commands/pr-review.md"
   _dotfiles_download ".config/opencode/sounds/dingaling.mp3"
