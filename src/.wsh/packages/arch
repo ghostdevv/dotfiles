@@ -265,6 +265,7 @@ gnome-keyring
 libsecret
 wireshark-qt
 bind
+iperf3
 
 # Browsers
 chromium
