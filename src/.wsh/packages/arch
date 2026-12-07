@@ -297,6 +297,7 @@ gst-libav
 gst-plugins-base
 gst-plugins-good
 gst-plugin-va
+cava
 
 # Physical Media
 makemkv
