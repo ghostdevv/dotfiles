@@ -66,6 +66,15 @@
 						"input": ["text", "image"],
 						"output": ["text"]
 					}
+				},
+				"qwen-4-35b-a3b": {
+					"name": "Qwen 4 35B A3B",
+					"cost": { "input": 0.06, "output": 0.36 },
+					"capabilities": {
+						"tools": true,
+						"input": ["text", "image"],
+						"output": ["text"]
+					}
 				}
 			}
 		},
