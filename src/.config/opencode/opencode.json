@@ -44,14 +44,14 @@
 			"models": {
 				"minimax-m2.5": {
 					"name": "MiniMax M2.5",
-					"cost": { "input": 0.3, "output": 1.2, "cache": { "read": 0.03 } },
+					"cost": { "input": 0.3, "output": 1.2 },
 					"capabilities": {
 						"tools": true
 					}
 				},
 				"minimax-m2.7": {
 					"name": "MiniMax M2.7",
-					"cost": { "input": 0.3, "output": 1.2, "cache": { "read": 0.06 } },
+					"cost": { "input": 0.6, "output": 1.8 },
 					"capabilities": {
 						"tools": true,
 						"input": ["text", "audio"],
@@ -60,7 +60,7 @@
 				},
 				"qwen-3.6-35b-a3b": {
 					"name": "Qwen 3.6 35B A3B",
-					"cost": { "input": 0.33, "output": 1.95 },
+					"cost": { "input": 0.117, "output": 0.875 },
 					"capabilities": {
 						"tools": true,
 						"input": ["text", "image"],
