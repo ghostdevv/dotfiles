@@ -209,6 +209,8 @@ rebar3
 watchexec
 craftos-pc
 strace
+libappindicator
+appmenu-gtk-module
 
 ## Wasm
 wasmtime
@@ -275,7 +277,7 @@ nss-mdns
 chromium
 brave-bin
 zen-browser-bin
-ladybird-git
+ladybird-bin
 firefox
 servo-bin
 
@@ -301,6 +303,7 @@ gst-libav
 gst-plugins-base
 gst-plugins-good
 gst-plugin-va
+gst-plugin-pipewire
 cava
 
 # Physical Media
