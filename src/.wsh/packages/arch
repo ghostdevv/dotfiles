@@ -206,12 +206,11 @@ vala
 watchexec
 gleam
 rebar3
+watchexec
 
 ## Wasm
 wasmtime
 wasmer
-emscripten
-emsdk
 wasi-sdk-bin
 
 # CLI Utilities
