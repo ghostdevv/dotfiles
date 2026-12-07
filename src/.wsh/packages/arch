@@ -249,6 +249,8 @@ lolcat
 jless
 goat-cli-bin
 websocat
+aspell
+aspell-en
 
 # Network & Security
 mullvad-vpn

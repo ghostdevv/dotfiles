@@ -149,3 +149,5 @@ function mm-to-px() {
     local a4h=$(echo "297 $dpi" | awk '{printf "%.0f", ($1 / 25.4) * $2}')
     echo "${mm}mm @ ${dpi}dpi = ${px}px  (A4 canvas: ${a4w}x${a4h}px)"
 }
+
+alias spellin="aspell --lang en_GB-ise -c"
