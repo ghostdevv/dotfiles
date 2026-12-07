@@ -204,6 +204,8 @@ webkit2gtk
 meson
 vala
 watchexec
+gleam
+rebar3
 
 ## Wasm
 wasmtime
