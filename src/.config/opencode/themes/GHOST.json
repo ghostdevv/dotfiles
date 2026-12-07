@@ -53,8 +53,8 @@
 			"light": "textMuted"
 		},
 		"background": {
-			"dark": "backgroundPrimary",
-			"light": "text"
+			"dark": "transparent",
+			"light": "transparent"
 		},
 		"backgroundPanel": {
 			"dark": "backgroundSecondary",

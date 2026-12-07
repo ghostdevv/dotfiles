@@ -115,9 +115,11 @@ window-rule {
     }
 }
 
-// clank.pi
+// clank.pi/opencode blur
 window-rule {
     match app-id="com.mitchellh.ghostty" title="^π -"
+    match app-id="com.mitchellh.ghostty" title="^OpenCode"
+    match app-id="com.mitchellh.ghostty" title="^OC "
 
     background-effect {
         blur true
