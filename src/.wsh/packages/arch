@@ -266,6 +266,8 @@ libsecret
 wireshark-qt
 bind
 iperf3
+net-tools
+nss-mdns
 
 # Browsers
 chromium
