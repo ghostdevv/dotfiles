@@ -22,8 +22,6 @@ ntfs-3g
 fwupd
 ntfsprogs
 
-
-
 # System Utilities
 timeshift
 reflector
@@ -360,3 +358,4 @@ gnome-system-monitor
 skrooge
 qflipper
 freecad
+poppler

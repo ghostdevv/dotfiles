@@ -159,6 +159,7 @@ function update-dotfiles() {
   _dotfiles_download ".config/opencode/sounds/dingdong.mp3"
   # Skills
   _dotfiles_download ".config/.agents/skills/readme/SKILL.md"
+  _dotfiles_download ".config/.agents/skills/pdf/SKILL.md"
   # Clank.pi
   _dotfiles_download ".pi/agent/models.json"
   _dotfiles_download ".pi/agent/settings.json"
