@@ -11,6 +11,7 @@ io.github.justinrdonnelly.bouncer
 # Development
 org.dbgate.DbGate
 org.gnome.meld
+org.gnome.Epiphany
 
 # Office & Productivity
 md.obsidian.Obsidian
@@ -20,6 +21,7 @@ org.gnucash.GnuCash
 org.moneymanagerex.MMEX
 ai.jan.Jan
 io.github.tanaybhomia.Whisp
+org.inkscape.Inkscape
 
 # Media & Content Creation
 org.gimp.GIMP
@@ -55,8 +57,9 @@ org.qbittorrent.qBittorrent
 org.localsend.localsend_app
 me.fouquet.Stencil
 
-# Virtualization
+# Virtualization (ish)
 org.gnome.Boxes
+com.usebottles.bottles
 
 # Hardware Tools
 com.orcaslicer.OrcaSlicer
