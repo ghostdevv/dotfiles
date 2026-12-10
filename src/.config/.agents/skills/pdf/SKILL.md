@@ -1,5 +1,5 @@
 ---
-name: PDF
+name: pdf
 description: Search and extract content from PDF files using text extraction tools
 ---
 

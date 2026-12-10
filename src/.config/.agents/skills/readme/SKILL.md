@@ -1,5 +1,5 @@
 ---
-name: Create a README.md
+name: readme
 description: Generate or update a concise README for the project
 ---
 
