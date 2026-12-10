@@ -115,6 +115,22 @@ window-rule {
     }
 }
 
+// Little Zen
+window-rule {
+    match app-id="zen" title="Little Zen"
+
+    open-floating true
+    open-fullscreen false
+    open-focused true
+
+    default-column-width { fixed 1200; }
+    default-window-height { fixed 800; }
+
+    shadow {
+        on
+    }
+}
+
 // clank.pi/opencode blur
 window-rule {
     match app-id="com.mitchellh.ghostty" title="^π -"
