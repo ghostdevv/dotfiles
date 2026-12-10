@@ -169,10 +169,6 @@ function update-system() {
   dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal/name "'Terminal'"
   dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal/command "'ghostty +new-window'"
   dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/terminal/binding "'<Super>T'"
-  ## guake
-  dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/guake-toggle/name "'Guake Toggle'"
-  dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/guake-toggle/command "'guake-toggle'"
-  dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/guake-toggle/binding "'<Alt>Return'"
   ## ulauncher
   dconf write /org/gnome/desktop/wm/keybindings/switch-input-source "@as []"
   dconf write /org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/launcher-toggle/name "'Launcher Toggle'"
@@ -192,27 +188,6 @@ function update-system() {
   gsettings set org.gtk.gtk4.Settings.FileChooser show-hidden true
   gsettings set org.gtk.gtk4.Settings.FileChooser sort-directories-first true
   gsettings set org.gnome.nautilus.preferences date-time-format 'detailed'
-  # guake
-  echo " - guake"
-  dconf write /org/guake/style/font/palette "'#151517171c1c:#ecec5f5f6767:#8080a7a76363:#fdfdc2c25353:#54548585c0c0:#bfbf8383c0c0:#5757c2c2c0c0:#eeeeecece7e7:#555555555555:#ffff69697373:#9393d3d39393:#ffffd1d15656:#4d4d8383d0d0:#ffff5555ffff:#8383e8e8e4e4:#ffffffffffff:#eeeeeeeeeeee:#121212121414'"
-  dconf write /org/guake/style/font/palette-name "'Custom'"
-  dconf write /org/guake/style/font/style "'Comic Mono 12'"
-  dconf write /org/guake/style/font/allow-bold "true"
-  dconf write /org/guake/style/background/transparency "65"
-  dconf write /org/guake/keybindings/global/show-hide "''"
-  dconf write /org/guake/general/use-trayicon "false"
-  dconf write /org/guake/general/window-width "80"
-  dconf write /org/guake/general/window-height "35"
-  dconf write /org/guake/general/window-losefocus "true"
-  dconf write /org/guake/general/gtk-use-system-default-theme "false"
-  dconf write /org/guake/general/gtk-prefer-dark-theme "true"
-  dconf write /org/guake/general/gtk-theme-name "'Adwaita'"
-  dconf write /org/guake/general/use-default-font "false"
-  dconf write /org/guake/style/cursor-blink-mode "1"
-  dconf write /org/guake/style/cursor-shape "1"
-  dconf write /org/guake/general/use-scrollbar "false"
-  dconf write /org/guake/general/hide-tabs-if-one-tab "true"
-  dconf write /org/guake/general/start-at-login "true"
   # clocks
   # echo " - clocks"
   # gsettings set org.gnome.clocks world-clocks "[{'location': <(uint32 2, <('New York', 'KNYC', true, [(0.71180344078725644, -1.2909618758762367)], [(0.71059804659265924, -1.2916478949920254)])>)>}]"

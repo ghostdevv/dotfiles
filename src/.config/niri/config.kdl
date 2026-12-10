@@ -126,12 +126,22 @@ window-rule {
     }
 }
 
-window-rule {
-    match app-id="Guake"
-    open-floating true
-    open-maximized false
-    open-focused true
-    default-floating-position x=0 y=0 relative-to="top"
+layer-rule {
+	match namespace="ghostty-quick-terminal"
+
+	geometry-corner-radius 12
+
+ 	shadow {
+        on
+        spread 8
+        softness 40
+        color "#00000050"
+    }
+
+	background-effect {
+        blur true
+        xray false
+    }
 }
 
 window-rule {
@@ -200,7 +210,7 @@ binds {
 	// Apps/shortcuts
 	Mod+F repeat=false hotkey-overlay-title="Open file manager" { spawn "nautilus"; }
 	Mod+T repeat=false hotkey-overlay-title="Open terminal" { spawn "ghostty" "+new-window"; }
-	Alt+Return repeat=false hotkey-overlay-title="Toggle guake" { spawn "guake-toggle"; }
+	Alt+Return repeat=false hotkey-overlay-title="Toggle quick terminal" { spawn "ghostty" "+toggle-quick-terminal"; }
 	Mod+Space repeat=false hotkey-overlay-title="Toggle ulauncher" { spawn "ulauncher-toggle"; }
 	Mod+V repeat=false hotkey-overlay-title="Open clipse" { spawn "ghostty" "--title=clipse-popup" "--background-opacity=0.85" "--window-width=12" "-e" "clipse"; }
 	Mod+N repeat=false hotkey-overlay-title="Open Whisp" { spawn "gtk-launch" "io.github.tanaybhomia.Whisp"; }
